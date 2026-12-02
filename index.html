@@ -622,6 +622,61 @@
       </article>
       </div>
 
+      <!-- PROJETO: CRÉDITO E PIX (BANCO CENTRAL) -->
+      <div class="project">
+      <div class="project-head">
+        <span class="num">Projeto 03 · Python · Databricks · Power BI</span>
+        <h3>Crédito e Pagamentos das Empresas</h3>
+        <p class="sub">Como os juros afetam a inadimplência das empresas e como o Pix está mudando a forma como elas pagam, com dados públicos do Banco Central.</p>
+      </div>
+      <article class="case">
+        <a class="case-image" href="https://github.com/Ig0rMendes/bcb-credito-pagamentos/blob/main/docs/img/painel_demo.gif" target="_blank" rel="noopener">
+          <img src="images/projetos/bcb-credito-painel.png" alt="Visão geral do painel de crédito e pagamentos das empresas, com KPIs, Pix por natureza, inadimplência e Selic" loading="lazy">
+          <span class="live"><i></i> demonstração animada</span>
+        </a>
+        <div class="case-body">
+          <div class="case-col">
+          <div class="case-block">
+            <span class="label">Problema</span>
+            <p>Quem empresta para empresas precisa saber com antecedência quando o risco de crédito vai subir. Juros e inadimplência andam juntos, mas não se sabia com quanto atraso nem com que confiança.</p>
+          </div>
+          <div class="case-block">
+            <span class="label">Solução</span>
+            <p>Pipeline de ponta a ponta com dados do Banco Central: coleta em <strong>Python</strong> com testes, camadas bronze, silver e gold em <strong>SQL no Databricks</strong> com checagens que param o processo se algum número não bater, atualização mensal pelo <strong>GitHub Actions</strong> e painel de <strong>4 páginas no Power BI</strong>. Análise estatística com defasagens, controles e validação fora da amostra.</p>
+          </div>
+          <div class="case-block">
+            <span class="label">Recomendações ao negócio</span>
+            <ul class="recs">
+              <li>Usar o juro real como <strong>alerta antecipado</strong> de risco de crédito PJ: quando ele sobe em relação a um ano antes, apertar a análise de crédito.</li>
+              <li>Não usar o modelo para provisionar valores: fora da amostra, o ganho sobre a previsão ingênua é pequeno e instável.</li>
+              <li>Combinar o sinal público com dados próprios da carteira (setor, porte, garantias), onde está a vantagem de uma instituição.</li>
+              <li>Priorizar soluções de Pix para empresas: o QR Code subiu de <strong>2,6% para 13,8%</strong> do valor do Pix com empresas.</li>
+            </ul>
+          </div>
+          </div>
+          <div class="case-col">
+          <span class="case-block"><span class="label">Principais resultados</span></span>
+          <div class="case-result">
+            <div><b>4 a 8 meses</b><span>entre a alta do juro real e a alta da inadimplência das empresas (pico em 6 meses)</span></div>
+            <div><b>72%</b><span>dos meses com alerta de juro em alta tiveram inadimplência maior 6 meses depois, contra 27% sem alerta</span></div>
+            <div><b>51,82%</b><span>do valor do Pix em out/26 foi entre empresas (B2B), contra 35,10% em out/21</span></div>
+            <div><b>6 etapas</b><span>automáticas por mês, com checagens que param o processo se algum número não bater</span></div>
+          </div>
+          <div class="case-tools">
+            <span class="tag">Python</span><span class="tag">pandas</span><span class="tag">statsmodels</span><span class="tag">SQL</span>
+            <span class="tag">Databricks</span><span class="tag">DuckDB</span><span class="tag">pytest</span><span class="tag">GitHub Actions</span>
+            <span class="tag">Power BI</span><span class="tag">DAX</span>
+          </div>
+          <p class="case-note"><b>Ressalva:</b> correlação não prova causa e, sem os meses de 2020 e 2021, o efeito estimado fica perto de zero. O juro real indica a direção da inadimplência, não o tamanho da mudança.</p>
+          <div class="case-actions">
+            <a class="btn btn-primary" href="https://github.com/Ig0rMendes/bcb-credito-pagamentos/blob/main/docs/img/painel_demo.gif" target="_blank" rel="noopener">Ver demonstração</a>
+            <a class="btn btn-ghost" href="https://github.com/Ig0rMendes/bcb-credito-pagamentos" target="_blank" rel="noopener">Ver código</a>
+          </div>
+          </div>
+        </div>
+      </article>
+      </div>
+
       <!--
         MODELO PARA NOVOS PROJETOS: copie um bloco <div class="project"> inteiro (cabeçalho + card)
         e cole depois do último projeto. Troque número ("Projeto 03"), ferramentas, título, subtítulo,
@@ -646,7 +701,7 @@
           <div class="chip-row">
             <span class="chip core">SQL Server</span><span class="chip core">Power Query</span><span class="chip core">ETL</span>
             <span class="chip">MySQL</span><span class="chip">SAP</span><span class="chip">Global LIMS</span>
-            <span class="chip">PEMS</span><span class="chip">ADA</span>
+            <span class="chip">PEMS</span><span class="chip">ADA</span><span class="chip">Databricks</span>
           </div>
         </div>
         <div class="skill-group">
@@ -681,7 +736,7 @@
         <div class="skill-group">
           <h3>Versionamento & Idiomas</h3>
           <div class="chip-row">
-            <span class="chip core">Git & GitHub</span><span class="chip">Ambientes virtuais</span>
+            <span class="chip core">Git & GitHub</span><span class="chip">GitHub Actions</span><span class="chip">Ambientes virtuais</span>
             <span class="chip">Inglês intermediário (B1)</span>
           </div>
         </div>
